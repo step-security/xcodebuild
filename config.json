@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "mxcl/xcodebuild",
+    "synced_tag": "v3.6.0",
+    "synced_commit": "d3ee9b419c1be9a988086c58fe0988f32d99cfc5",
+    "archived": false
+  }
+}
